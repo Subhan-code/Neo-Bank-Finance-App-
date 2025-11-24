@@ -1,0 +1,5 @@
+{
+  "name": "NeoBank Mobile",
+  "description": "A minimal, high-contrast fintech application dashboard featuring account management, card selection, and transaction tracking.",
+  "requestFramePermissions": []
+}
